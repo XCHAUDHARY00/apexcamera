@@ -23,8 +23,9 @@ jobs:
 
       - name: Install Android 36.1 Platform & Build Tools
         run: |
-          yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-36.1" "build-tools;36.0.0"
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          yes | sdkmanager --update > /dev/null 2>&1 || true
+          yes | sdkmanager "platforms;android-36.1" "build-tools;36.0.0"
 
       - name: Generate Debug Keystore
         run: |
@@ -37,11 +38,11 @@ jobs:
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
 
       - name: Build Debug APK
-        run: |
-          chmod +x gradlew
-          ./gradlew :app:assembleDebug --no-daemon
+        run: gradle :app:assembleDebug --no-daemon
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
