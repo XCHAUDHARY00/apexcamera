@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ApexCam Pro</string>
+    <string name="camera_permission_title">Camera &amp; Studio Audio</string>
+    <string name="camera_permission_desc">ApexCam Pro needs direct Camera2 hardware access and microphone input for 12-bit ProRAW capture, Smart HDR fusion, and 48kHz AAC cinematic video.</string>
+    <string name="grant_access">Enable Camera Hardware</string>
+    <string name="open_settings">Open System Settings</string>
+    <string name="shutter_desc">Capture photo or toggle video recording</string>
+    <string name="flip_camera_desc">Switch between rear and front sensors</string>
+    <string name="gallery_thumb_desc">Open latest captured media</string>
+    <string name="hardware_info_desc">View Camera2 sensor diagnostics</string>
+    <string name="styles_panel_desc">Open Photographic Styles and color lab</string>
+    <string name="flash_toggle_desc">Cycle flash mode</string>
+    <string name="grid_toggle_desc">Toggle rule-of-thirds grid</string>
+    <string name="thermal_guard_4k">4K HEVC 60Mbps · Bokeh Off for Thermal Guard</string>
+    <string name="frame_drop_pill">GPU &gt;41ms · Switch to 720p 60fps Cinematic</string>
+</resources>

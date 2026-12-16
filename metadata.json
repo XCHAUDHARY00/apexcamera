@@ -1,0 +1,6 @@
+{
+  "name": "ApexCam Pro",
+  "description": "Computational camera and cinematic video studio with real-time OpenGL color science, multi-frame Smart HDR fusion, AI depth bokeh, and 12-bit ProRAW DNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
